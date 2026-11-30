@@ -2,7 +2,7 @@
 
 A free, ad-free, zero-tracking, Spanish-first page (Spanish and English). You enter the date your DACA expires; the page shows, as plain dates, the window USCIS recommends for filing a renewal (150 to 120 days before that date) and can make a calendar file (.ics) with 2 or 3 reminders. Everything runs in your browser: nothing is stored or sent.
 
-Status: private draft. Not published. Planned address once shipped: https://brianallengit.github.io/renueva-daca-az/
+Status: live at https://brianallengit.github.io/renueva-daca-az/ (GitHub Pages, branch `main`, folder `/`).
 
 ## What the page does
 
@@ -24,7 +24,14 @@ Status and timing text are quoted unchanged from USCIS (`tools/quotes.json`, bui
 
 ## Privacy promise
 
-No cookies, no localStorage, no accounts, no forms sent, no analytics, no ads, no third-party fonts or scripts. A strict Content Security Policy blocks every outside request. The language choice lives only in the page address (`?lang=en`). The date you type is never sent anywhere. GitHub Pages, the planned host, may keep standard visit logs the page cannot see.
+No cookies, no localStorage, no accounts, no forms sent, no analytics, no ads, no third-party fonts or scripts. A strict Content Security Policy blocks every outside request. The language choice lives only in the page address (`?lang=en`). The date you type is never sent anywhere. GitHub Pages, the host, may keep standard visit logs the page cannot see.
+
+## Automated checks (GitHub Actions)
+
+- `ci` (`.github/workflows/ci.yml`): on every pull request and push to `main`, runs `node --test tests/window.test.js` and `python3 tools/verify_quotes.py`.
+- `monitor` (`.github/workflows/monitor.yml`): every hour, requests the live page and checks it still says "Renueva tu DACA". If that fails it opens one issue labeled `monitor` (and none while one is open). It uses only GitHub Actions: no third-party service, nothing stored.
+
+Actions are pinned to full commit SHAs and each workflow asks for the least permissions it needs.
 
 ## Checks (all in Docker)
 
@@ -37,9 +44,9 @@ node --test tests/window.test.js
 
 Evidence: [docs/DEFINITION-OF-DONE.md](docs/DEFINITION-OF-DONE.md), [docs/screenshots](docs/screenshots), [docs/lighthouse](docs/lighthouse). `tools/fetch/` has the capture scripts (headless Chromium in Docker; uscis.gov returns 403 to plain fetches). Re-capture and re-run before shipping: court rulings change DACA often.
 
-## Deploy to GitHub Pages (only when the owner says so)
+## Hosting
 
-1. Make the repository public. 2. Settings, Pages, branch `main`, folder `/ (root)`. 3. If the address changes, update `SITE_URL` in `tools/build.py` and rebuild.
+The site is served by GitHub Pages from branch `main`, folder `/ (root)`. Merging to `main` publishes it. If the address changes, update `SITE_URL` in `tools/build.py` and rebuild.
 
 ## License
 
