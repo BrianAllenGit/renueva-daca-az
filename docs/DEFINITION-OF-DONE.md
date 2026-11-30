@@ -1,6 +1,6 @@
 # Website definition of done: evidence
 
-Mirrors Brian's website definition of done (vault: `me/working-together/web-definition-of-done.md`). Run 2026-11-27 inside Docker only (Playwright 1.49.1 image, axe-core 4.10.2, Lighthouse 12.2.1). Re-run with `./tools/audit.sh` and `./tools/dod.sh`. Planned address (not live): https://brianallengit.github.io/renueva-daca-az/
+Mirrors Brian's website definition of done (vault: `me/working-together/web-definition-of-done.md`). Run 2026-11-27 inside Docker only (Playwright 1.49.1 image, axe-core 4.10.2, Lighthouse 12.2.1). Re-run with `./tools/audit.sh` and `./tools/dod.sh`. Live address: https://brianallengit.github.io/renueva-daca-az/
 
 Language approach: one page, one canonical URL, both languages in the same static HTML; `es`, `en`, `x-default` alternates all point to it, as in the sibling sites. `?lang=en` is a share link.
 
@@ -37,7 +37,7 @@ Language approach: one page, one canonical URL, both languages in the same stati
 - [x] Zero tracking, storage, ads, third-party requests: the calculator test fails on any external request, console error, or localStorage, sessionStorage or cookie use (0 seen). Strict CSP.
 - [x] Quotes verified word for word against captures (`tools/verify_quotes.py`, 5 of 5, plus the USCIS page date). No legal wording written by us.
 - [x] Date logic: 14 node:test tests pass in Docker (`docs/lighthouse/unit-tests.txt`).
-- [x] No person named in the HTML or JSON-LD apart from the planned host.
+- [x] No person named in the HTML or JSON-LD apart from the host.
 
 ## Needs a human (before shipping)
 - [ ] Native Spanish read of `docs/NEEDS-NATIVE-READ.md` (and the result messages in `app.js`, calendar titles in `window.js`).
