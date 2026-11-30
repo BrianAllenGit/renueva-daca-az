@@ -31,6 +31,8 @@ No cookies, no localStorage, no accounts, no forms sent, no analytics, no ads, n
 - `ci` (`.github/workflows/ci.yml`): on every pull request and push to `main`, runs `node --test tests/window.test.js` and `python3 tools/verify_quotes.py`.
 - `monitor` (`.github/workflows/monitor.yml`): every hour, requests the live page and checks it still says "Renueva tu DACA". If that fails it opens one issue labeled `monitor` (and none while one is open). It uses only GitHub Actions: no third-party service, nothing stored.
 
+Two limits: the monitor only runs from `main`, and GitHub pauses scheduled workflows after 60 days with no repository activity, so glance at the Actions tab now and then. `ci` is advisory unless branch protection requires it (Settings, Branches).
+
 Actions are pinned to full commit SHAs and each workflow asks for the least permissions it needs.
 
 ## Checks (all in Docker)
