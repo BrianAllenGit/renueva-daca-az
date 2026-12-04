@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brianallengit.github.io/renueva-daca-az/sitemap.xml
+Sitemap: https://camino.earth/renueva-daca-az/sitemap.xml

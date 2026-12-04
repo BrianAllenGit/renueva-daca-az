@@ -21,7 +21,7 @@ No ticket given by Brian. Default from the factory plan: "add CI that runs `node
 
 ## Contradictions and gaps seen so far
 
-- README says "Status: private draft. Not published", but the repo is PUBLIC and Pages returns HTTP 200 at https://brianallengit.github.io/renueva-daca-az/. Which is true decides what the monitor watches.
+- README says "Status: private draft. Not published", but the repo is PUBLIC and Pages returns HTTP 200 at https://camino.earth/renueva-daca-az/. Which is true decides what the monitor watches.
 - README says all checks run in Docker (axe, audit.sh, dod.sh). CI on plain `node --test` covers only the date logic, not quote verification (`tools/verify_quotes.py`) or axe.
 - "No tracking" promise: monitor must use only GitHub Actions, no vendor, no third-party ping service.
 

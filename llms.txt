@@ -15,8 +15,8 @@
 - Open the page, pick Spanish or English (English at ?lang=en), type the day, month and year, press the button. It needs JavaScript for the calculation; the USCIS quotes are in the static HTML.
 
 ## Key links
-- Page: https://brianallengit.github.io/renueva-daca-az/
-- English view: https://brianallengit.github.io/renueva-daca-az/?lang=en
+- Page: https://camino.earth/renueva-daca-az/
+- English view: https://camino.earth/renueva-daca-az/?lang=en
 
 ## Sources
 - USCIS DACA page: https://www.uscis.gov/DACA (Spanish: https://www.uscis.gov/es/DACA)

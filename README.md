@@ -2,7 +2,7 @@
 
 A free, ad-free, zero-tracking, Spanish-first page (Spanish and English). You enter the date your DACA expires; the page shows, as plain dates, the window USCIS recommends for filing a renewal (150 to 120 days before that date) and can make a calendar file (.ics) with 2 or 3 reminders. Everything runs in your browser: nothing is stored or sent.
 
-Status: live at https://brianallengit.github.io/renueva-daca-az/ (GitHub Pages, branch `main`, folder `/`).
+Status: live at https://camino.earth/renueva-daca-az/ (GitHub Pages, branch `main`, folder `/`).
 
 ## What the page does
 

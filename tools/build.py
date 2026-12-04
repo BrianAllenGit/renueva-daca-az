@@ -13,7 +13,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHECKED = "2026-11-27"
 CHECKED_TXT = {"es": "27 de noviembre de 2026", "en": "November 27, 2026"}
-SITE_URL = "https://brianallengit.github.io/renueva-daca-az/"
+SITE_URL = "https://camino.earth/renueva-daca-az/"
 NAME = "Renueva tu DACA"
 # What USCIS says today about renewals: "accepting" (USCIS continues to accept and process renewals) or anything else.
 # If USCIS changes the status, change this AND re-capture the quotes; the page then hides the dates and says so (see app.js).
@@ -293,7 +293,7 @@ def build_page():
 
 <main id="main" tabindex="-1">
 %(main)s
-<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/">Conoce tus derechos</a><a class="btn secondary" href="https://brianallengit.github.io/ser-querido-detenido-az/">Un ser querido detenido</a><a class="btn secondary" href="https://brianallengit.github.io/verifica-tu-ayuda-az/">Verifica a quien te ayuda con inmigración</a><a class="btn secondary" href="https://brianallengit.github.io/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/?lang=en">Know your rights</a><a class="btn secondary" href="https://brianallengit.github.io/ser-querido-detenido-az/?lang=en">A loved one was detained</a><a class="btn secondary" href="https://brianallengit.github.io/verifica-tu-ayuda-az/?lang=en">Check who is helping with your immigration case</a><a class="btn secondary" href="https://brianallengit.github.io/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
+<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://camino.earth/conoce-tus-derechos-az/">Conoce tus derechos</a><a class="btn secondary" href="https://camino.earth/ser-querido-detenido-az/">Un ser querido detenido</a><a class="btn secondary" href="https://camino.earth/verifica-tu-ayuda-az/">Verifica a quien te ayuda con inmigración</a><a class="btn secondary" href="https://camino.earth/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://camino.earth/conoce-tus-derechos-az/?lang=en">Know your rights</a><a class="btn secondary" href="https://camino.earth/ser-querido-detenido-az/?lang=en">A loved one was detained</a><a class="btn secondary" href="https://camino.earth/verifica-tu-ayuda-az/?lang=en">Check who is helping with your immigration case</a><a class="btn secondary" href="https://camino.earth/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
 </main>
 
 <footer>
