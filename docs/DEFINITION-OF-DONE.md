@@ -1,6 +1,6 @@
 # Website definition of done: evidence
 
-Mirrors Brian's website definition of done (vault: `me/working-together/web-definition-of-done.md`). Run 2026-11-27 inside Docker only (Playwright 1.49.1 image, axe-core 4.10.2, Lighthouse 12.2.1). Re-run with `./tools/audit.sh` and `./tools/dod.sh`. Live address: https://brianallengit.github.io/renueva-daca-az/
+Mirrors Brian's website definition of done (vault: `me/working-together/web-definition-of-done.md`). Run 2026-11-27 inside Docker only (Playwright 1.49.1 image, axe-core 4.10.2, Lighthouse 12.2.1). Re-run with `./tools/audit.sh` and `./tools/dod.sh`. Live address: https://camino.earth/renueva-daca-az/
 
 Language approach: one page, one canonical URL, both languages in the same static HTML; `es`, `en`, `x-default` alternates all point to it, as in the sibling sites. `?lang=en` is a share link.
 

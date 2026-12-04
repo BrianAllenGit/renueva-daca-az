@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     env:
-      TARGET_URL: https://brianallengit.github.io/renueva-daca-az/
+      TARGET_URL: https://camino.earth/renueva-daca-az/
     steps:
       - name: Check the live page answers with the expected content
         run: |
