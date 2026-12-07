@@ -3,9 +3,9 @@
   // Nothing is stored and nothing is sent. The language choice lives only in the page address (?lang=en).
   // The calculation (window.js) runs here, in the browser. The calendar file is built here and handed to the browser as a download.
   var W = window.DacaWindow;
-  var TITLES = { es: 'Renueva tu DACA: calcula cuándo presentar tu renovación', en: 'Renew your DACA: find the window to file your renewal' };
+  var TITLES = { es: 'Renueva tu DACA en Arizona: cuándo presentar tu renovación', en: 'Renew your DACA: find the window to file your renewal' };
   var DESCS = {
-    es: 'Escribe la fecha en que vence tu DACA y mira el plazo que recomienda USCIS para renovar. Recordatorio para tu calendario. Sin rastreo. Español e inglés.',
+    es: 'Escribe la fecha en que vence tu DACA y mira el plazo que USCIS recomienda para renovar en Arizona. Recordatorio para tu calendario. Sin rastreo. Español e inglés.',
     en: 'Enter the date your DACA expires and see the renewal window USCIS recommends. Calendar reminder file. No tracking. Spanish and English.'
   };
   var MSG = {
