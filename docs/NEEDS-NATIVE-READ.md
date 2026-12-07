@@ -38,8 +38,8 @@ Every Spanish string we wrote (navigation labels, calculator labels and results,
 - <strong>Los plazos son un cálculo en días.</strong> Se cuentan días de calendario hacia atrás desde la fecha de vencimiento: 150 días para abrir y 120 días para cerrar, que es lo que dice la cita de USCIS. Si tu aparato muestra otra fecha, confía en la página de USCIS.
 - Este sitio está alojado en GitHub Pages, que puede guardar registros estándar de visitas que nosotros no podemos ver ni controlar.
 - Esta calculadora necesita JavaScript. Sin JavaScript, la regla de USCIS está copiada más abajo.
-- Renueva tu DACA: calcula cuándo presentar tu renovación
-- Escribe la fecha en que vence tu DACA y mira el plazo que recomienda USCIS para renovar. Recordatorio para tu calendario. Sin rastreo. Español e inglés.
+- Renueva tu DACA en Arizona: cuándo presentar tu renovación
+- Escribe cuándo vence tu DACA y mira el plazo que USCIS recomienda para renovar en Arizona. Recordatorio para tu calendario. Sin rastreo. Español e inglés.
 - Renueva tu DACA: calcula el plazo para presentar tu renovación. Renew your DACA: find your filing window.
 - Ir al contenido
 - Calculadora del plazo

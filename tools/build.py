@@ -22,9 +22,9 @@ E = html.escape
 Q = json.load(open(os.path.join(ROOT, "tools", "quotes.json"), encoding="utf-8"))
 
 T = {
-    "title": "Renueva tu DACA: calcula cuándo presentar tu renovación",
+    "title": "Renueva tu DACA en Arizona: cuándo presentar tu renovación",
     "title_en": "Renew your DACA: find the window to file your renewal",
-    "desc": "Escribe la fecha en que vence tu DACA y mira el plazo que recomienda USCIS para renovar. Recordatorio para tu calendario. Sin rastreo. Español e inglés.",
+    "desc": "Escribe cuándo vence tu DACA y mira el plazo que USCIS recomienda para renovar en Arizona. Recordatorio para tu calendario. Sin rastreo. Español e inglés.",
     "desc_en": "Enter the date your DACA expires and see the renewal window USCIS recommends. Calendar reminder file. No tracking. Spanish and English.",
     "imgalt": "Renueva tu DACA: calcula el plazo para presentar tu renovación. Renew your DACA: find your filing window.",
 }
